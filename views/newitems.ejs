@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Item</title>
+</head>
+<body>
+    <h1>Items Added</h1>
+    <p>Item Name: <%= item.name %></p>
+    <p>Quantity: <%= item.quantity %></p>
+    <p>Description: <%= item.description %></p>
+    <a href="/">Back to listing Page</a>
+    <a href="/items">Add Another Item</a>
+    <a href="/items/edit">Edit This Item</a>
+    <form action="/items/<%= item._id %>?_method=DELETE" method="POST">
+        <button type="submit">Delete This Item</button>
+    </form>
+</body>
+</html>
